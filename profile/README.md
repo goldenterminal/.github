@@ -1,46 +1,54 @@
-# Golden Terminal
+[![Golden Terminal](assets/cover.webp)](https://goldenterminal.dev/)
 
-**Make your AI more useful.**
+<h1 align="center">Make your AI more useful.</h1>
 
-Use your AI assistant to work on a server, share a file from chat or help a customer fix a PC. Here’s where to start.
+<p align="center">
+  <a href="https://goldenterminal.dev/"><strong>Website</strong></a> ·
+  <a href="https://goldenterminal.dev/help/connections/">Connect your computer</a> ·
+  <a href="https://goldenterminal.dev/help/">Help center</a> ·
+  <a href="https://github.com/goldenterminal/golden-terminal-client">MIT session clients</a> ·
+  <a href="#contact-golden-terminal">Contact</a>
+</p>
 
-## Golden Terminal
+## <img src="assets/mark.png" width="32" alt=""> Golden Terminal
 
-**Available** · Windows, macOS and Linux
+**Available · Windows, macOS and Linux**
 
-Connect an MCP-compatible AI assistant to a temporary terminal session on your computer or server. Your assistant can run commands with your user permissions and return the results directly to chat.
+Connect your AI assistant to a temporary terminal session on a computer or server you manage. The assistant can run commands with your account’s permissions and return the results to your chat.
 
-> “What’s taking up space on this server? Show me the five largest directories. Don’t delete anything.”
+> What’s taking up space on this server? Show me the five largest directories. Don’t delete anything.
 
-[Explore Golden Terminal](https://goldenterminal.dev/) · [Connect a computer](https://goldenterminal.dev/help/connections/)
+[**Website**](https://goldenterminal.dev/) · [Product repository](https://github.com/goldenterminal/golden-terminal) · [Connection guide](https://goldenterminal.dev/help/connections/) · [Client source code](https://github.com/goldenterminal/golden-terminal-client) · [MIT license](https://github.com/goldenterminal/golden-terminal-client/blob/main/session/LICENSE)
 
-## Golden Drop
+## <img src="assets/drop.svg" width="32" alt=""> Golden Drop
 
-**Available** · File sharing from AI chat
+**Available · File sharing from AI chat**
 
 Share a report, a presentation or several files from a compatible AI chat with one temporary download link. Anyone with the link can download the files in a browser without a Golden account.
 
-> “Bundle the report and charts into a ZIP and give me a link I can send to my team.”
+> Bundle the report and charts into a ZIP and give me a link I can send to my team.
 
-[Explore Golden Drop](https://drop.goldenterminal.dev/)
+[**Website**](https://drop.goldenterminal.dev/) · [Product repository](https://github.com/goldenterminal/golden-drop) · [How it works](https://drop.goldenterminal.dev/how-it-works/) · [Setup guide](https://github.com/goldenterminal/golden-drop/blob/main/docs/connect.md)
 
-## Golden Remote Help
+## <img src="assets/mark.png" width="32" alt=""> Golden Remote Help
 
-**Early Access** · For technicians and repair shops
+**Early Access · Windows · For technicians and repair shops**
 
-With your customer’s permission, use your own AI assistant to diagnose and fix issues on their Windows PC. You can work remotely or in the shop and see the results in your usual chat.
+With your customer’s permission, use your AI assistant to diagnose and fix issues on their Windows PC. Work remotely or in the shop and review the results in your usual chat.
 
-> “The customer’s printer stopped working after a Windows update. Check the print queue and driver version before making any changes.”
+> The customer’s printer stopped working after a Windows update. Check the print queue and driver version before making any changes.
 
-[Explore Golden Remote Help](https://help.goldenterminal.dev/en/) · [Join a session as a customer](https://help.goldenterminal.dev/en/client/)
+[**Website**](https://help.goldenterminal.dev/en/) · [Product repository](https://github.com/goldenterminal/golden-remote-help) · [Technician dashboard](https://help.goldenterminal.dev/en/account/) · [Get help on my PC](https://help.goldenterminal.dev/en/client/)
 
-## Golden AI Fix
+## <img src="assets/mark.png" width="32" alt=""> Golden AI Fix
 
-**In development** · For people troubleshooting their own Windows PC
+**In development · For people troubleshooting their own Windows PC**
 
 Golden AI Fix is designed to help you solve problems without a technician or a separate AI setup. You’ll describe what went wrong in your own words, review the proposed fix and decide whether to apply it.
 
 *Golden AI Fix is not yet publicly available.*
+
+[**Product repository**](https://github.com/goldenterminal/golden-ai-fix) · [How you’ll control changes](https://github.com/goldenterminal/golden-ai-fix/blob/main/docs/control.md) · [Private alpha test notes](https://github.com/goldenterminal/golden-ai-fix/blob/main/docs/cooling.md)
 
 ## Contact Golden Terminal
 
